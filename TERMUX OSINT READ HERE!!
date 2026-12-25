@@ -1,0 +1,5 @@
+pkg update && pkg upgrade -y
+pkg install python termux-api -y
+termux-setup-storage
+nano korsanHub.py   # kodu yapıştır ve kaydet
+python korsanHub.py
